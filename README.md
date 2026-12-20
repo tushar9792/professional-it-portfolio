@@ -1,46 +1,48 @@
 # Professional IT Portfolio
 
-Welcome! I’m **Tushar Naxane**, an IT operations and infrastructure professional building practical skills and projects across cloud, Linux administration, automation, monitoring, and security.
+Hi, I'm **Tushar Naxane**. I currently work as a **Fraud Prevention Analyst and Representative**, and I am looking to move into a technology role.
 
-This repository is the central index for my hands-on work. Each project links to its source repository and includes a short overview of the problem, tools, implementation, and learning outcomes.
+In my current role, I review alerts for suspicious transactions, investigate activity for red flags, assess whether the concerns can be cleared based on the available facts, and prepare investigation reports when they cannot. I submit those reports through the Financial Crime Reference Portal to the Front Line Unit.
 
-## Technical focus
+The work has taught me to look closely at evidence, question unusual activity, document findings clearly, and make decisions based on facts. I want to bring that same approach into IT and security.
 
-- **Cloud & infrastructure:** AWS, Microsoft Azure, Terraform
-- **Systems administration:** Linux, Ubuntu, Windows administration
-- **IT operations:** Help desk workflows, monitoring, troubleshooting
-- **Containers & delivery:** Docker, Docker Compose, GitHub Actions
-- **Observability:** Prometheus, Grafana
-- **Identity & security:** IAM concepts, Microsoft Entra ID, Microsoft 365
-- **Security operations:** Microsoft Sentinel, KQL, Logic Apps automation
+I have been building my technical knowledge through practical projects and labs. I learn by setting up environments, testing configurations, fixing problems, and recording the results.
 
-## Featured projects
+## Practical projects
 
-| Project | What it demonstrates | Repository |
+| Project | What I practised | Source |
 |---|---|---|
-| AWS IT Support Portal | Containerized IT support portal with application and database services | [View source](https://github.com/tushar9792/aws-it-support-portal) |
-| IT Operations Monitoring Portal | Monitoring-oriented application with PostgreSQL, Prometheus metrics, and Grafana | [View source](https://github.com/tushar9792/it-operations-monitoring-portal) |
-| Azure VM & Storage with Terraform | Infrastructure-as-code practice for Azure virtual machines and storage | [View source](https://github.com/tushar9792/azure-vm-storage-terraform) |
+| IT Operations Monitoring Portal | Docker Compose, Python, PostgreSQL, Prometheus, Grafana, health checks, metrics, and GitHub Actions | [View repository](https://github.com/tushar9792/it-operations-monitoring-portal) |
+| AWS IT Support Portal | Python application, PostgreSQL, Docker, Docker Compose, Nginx, service networking, and troubleshooting | [View repository](https://github.com/tushar9792/aws-it-support-portal) |
+| Azure VM and Storage with Terraform | Terraform configuration and infrastructure-as-code practice for Azure resources | [View repository](https://github.com/tushar9792/azure-vm-storage-terraform) |
+| Microsoft Sentinel and Entra ID alerting lab | KQL, audit logs, analytics rules, incident automation, and Logic Apps | [Read project overview](./documentation/project-case-studies/Technical-Projects-Overview.md) |
+| Microsoft Entra ID and Microsoft 365 IAM lab | User and group provisioning, RBAC, SSO concepts, MFA, Conditional Access, and Teams governance | [Read project overview](./documentation/project-case-studies/Technical-Projects-Overview.md) |
+| Proxmox and Ubuntu Server lab | Virtualisation, Linux administration, private networking, NAT, firewall rules, and Cockpit | [Read project overview](./documentation/project-case-studies/Technical-Projects-Overview.md) |
 
-## Freelance and technical case studies
+## Technical areas
 
-- [Upwork Portfolio & Technical Project Overview](./documentation/upwork-projects/Upwork-Portfolio-Overview.md)
-- [Upwork profile and portfolio](https://www.upwork.com/freelancers/~01e108cee2470a7062?p=2122137294071812096)
+- Linux and Ubuntu Server
+- IT support and troubleshooting
+- Docker and Docker Compose
+- Python and automation
+- AWS and Microsoft Azure
+- Terraform
+- PostgreSQL
+- Prometheus and Grafana
+- Microsoft Entra ID and Microsoft 365
+- Microsoft Sentinel and KQL
+- GitHub and GitHub Actions
 
-The overview summarises selected work in Microsoft Sentinel / Entra ID alerting, Microsoft 365 IAM, and Proxmox / Ubuntu infrastructure administration. Supporting PDFs are being prepared for publication after privacy review.
+## Career direction
 
-## Project notes
+I am exploring opportunities in IT support, cloud support, Linux/system administration, IT operations, and security operations. My current professional experience is in fraud prevention and transaction investigation; the technical projects here show the practical skills I am developing for a move into technology.
 
-- [Projects](./projects)
-- [Upwork project documentation](./documentation/upwork-projects)
-- [Screenshots and diagrams](./screenshots)
+## More about the projects
 
-## Tools and technologies
-
-`Linux` · `Python` · `AWS` · `Azure` · `Terraform` · `Docker` · `GitHub Actions` · `PostgreSQL` · `Prometheus` · `Grafana` · `Microsoft Sentinel` · `Entra ID`
+See the [technical project overview](./documentation/project-case-studies/Technical-Projects-Overview.md) for more detail about the labs and practical work.
 
 ## Contact
 
 - GitHub: [@tushar9792](https://github.com/tushar9792)
 
-*This portfolio documents practical learning and project work. Project descriptions reflect the evidence and scope stated in the linked materials; lab exercises and illustrative designs are not represented as production client deployments.*
+*I have described the scope of each project as accurately as possible. Personal labs and illustrative designs are not represented as production client deployments.*
