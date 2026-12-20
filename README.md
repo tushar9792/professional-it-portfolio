@@ -12,6 +12,7 @@ This repository is the central index for my hands-on work. Each project links to
 - **Containers & delivery:** Docker, Docker Compose, GitHub Actions
 - **Observability:** Prometheus, Grafana
 - **Identity & security:** IAM concepts, Microsoft Entra ID, Microsoft 365
+- **Security operations:** Microsoft Sentinel, KQL, Logic Apps automation
 
 ## Featured projects
 
@@ -21,18 +22,25 @@ This repository is the central index for my hands-on work. Each project links to
 | IT Operations Monitoring Portal | Monitoring-oriented application with PostgreSQL, Prometheus metrics, and Grafana | [View source](https://github.com/tushar9792/it-operations-monitoring-portal) |
 | Azure VM & Storage with Terraform | Infrastructure-as-code practice for Azure virtual machines and storage | [View source](https://github.com/tushar9792/azure-vm-storage-terraform) |
 
-Project notes are available in the [projects](./projects) directory.
+## Freelance and technical case studies
 
-## Project documentation
+- [Upwork Portfolio & Technical Project Overview](./documentation/upwork-projects/Upwork-Portfolio-Overview.md)
+- [Upwork profile and portfolio](https://www.upwork.com/freelancers/~01e108cee2470a7062?p=2122137294071812096)
 
-I will add architecture notes, setup guides, screenshots, troubleshooting write-ups, and selected freelance/Upwork project documentation here as those materials are reviewed and prepared for public sharing.
+The overview summarises selected work in Microsoft Sentinel / Entra ID alerting, Microsoft 365 IAM, and Proxmox / Ubuntu infrastructure administration. Supporting PDFs are being prepared for publication after privacy review.
+
+## Project notes
+
+- [Projects](./projects)
+- [Upwork project documentation](./documentation/upwork-projects)
+- [Screenshots and diagrams](./screenshots)
 
 ## Tools and technologies
 
-`Linux` · `Python` · `AWS` · `Azure` · `Terraform` · `Docker` · `GitHub Actions` · `PostgreSQL` · `Prometheus` · `Grafana`
+`Linux` · `Python` · `AWS` · `Azure` · `Terraform` · `Docker` · `GitHub Actions` · `PostgreSQL` · `Prometheus` · `Grafana` · `Microsoft Sentinel` · `Entra ID`
 
 ## Contact
 
 - GitHub: [@tushar9792](https://github.com/tushar9792)
 
-*This portfolio documents practical learning and project work. Project descriptions reflect the work represented in the linked repositories; please refer to each repository for implementation details.*
+*This portfolio documents practical learning and project work. Project descriptions reflect the evidence and scope stated in the linked materials; lab exercises and illustrative designs are not represented as production client deployments.*
