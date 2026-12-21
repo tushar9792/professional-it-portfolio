@@ -1,48 +1,43 @@
 # Professional IT Portfolio
 
-Hi, I'm **Tushar Naxane**. I currently work as a **Fraud Prevention Analyst and Representative**, and I am looking to move into a technology role.
+Hi, I'm **Tushar Naxane**. I currently work as a **Fraud Analyst** and have over 5 years of experience in fraud prevention, transaction monitoring, financial crime prevention, and account security.
 
-In my current role, I review alerts for suspicious transactions, investigate activity for red flags, assess whether the concerns can be cleared based on the available facts, and prepare investigation reports when they cannot. I submit those reports through the Financial Crime Reference Portal to the Front Line Unit.
+My professional experience includes account security activities such as monitoring account activity logs, handling account access restoration, and account suspension. I have also worked in areas related to AML, identity theft, account takeover (ATO), suspicious transactions, and malicious chargebacks. I have experience mentoring new team members and helping them understand work processes.
 
-The work has taught me to look closely at evidence, question unusual activity, document findings clearly, and make decisions based on facts. I want to bring that same approach into IT and security.
+I am now looking for an opportunity to move into the IT industry and build my career in a technical role. Alongside my professional experience, I have developed technical skills through hands-on projects, virtual labs, and self-learning. I have worked with technologies related to IT support, system administration, cloud infrastructure, identity and access management, and security monitoring.
 
-I have been building my technical knowledge through practical projects and labs. I learn by setting up environments, testing configurations, fixing problems, and recording the results.
+## Practical projects and labs
 
-## Practical projects
+| Project / Lab | Practical work |
+|---|---|
+| Azure infrastructure with Terraform | Practised provisioning Azure virtual machine and storage resources using Terraform and infrastructure-as-code configurations. |
+| Microsoft Sentinel and Entra ID security lab | Used KQL to review sign-in events, identify unsuccessful login attempts, and explore security alerts and incident investigation. |
+| Microsoft Entra ID and Microsoft 365 IAM lab | Practised user and group management, role-based access control, MFA, Conditional Access, and identity administration. |
+| Okta IAM and SSO lab | Practised identity management, user access, application authentication, and Single Sign-On concepts using Okta. |
+| Scalefusion device management lab | Explored device management and BYOD-related administration and security concepts. |
+| Proxmox and Ubuntu Server lab | Practised virtual machine management, Linux administration, SSH, user and group management, permissions, private networking, NAT, and firewall configuration. |
+| Zoho Mail and domain configuration | Worked with domain-related email setup, DNS records, and basic email delivery troubleshooting. |
 
-| Project | What I practised | Source |
-|---|---|---|
-| IT Operations Monitoring Portal | Docker Compose, Python, PostgreSQL, Prometheus, Grafana, health checks, metrics, and GitHub Actions | [View repository](https://github.com/tushar9792/it-operations-monitoring-portal) |
-| AWS IT Support Portal | Python application, PostgreSQL, Docker, Docker Compose, Nginx, service networking, and troubleshooting | [View repository](https://github.com/tushar9792/aws-it-support-portal) |
-| Azure VM and Storage with Terraform | Terraform configuration and infrastructure-as-code practice for Azure resources | [View repository](https://github.com/tushar9792/azure-vm-storage-terraform) |
-| Microsoft Sentinel and Entra ID alerting lab | KQL, audit logs, analytics rules, incident automation, and Logic Apps | [Read project overview](./documentation/project-case-studies/Technical-Projects-Overview.md) |
-| Microsoft Entra ID and Microsoft 365 IAM lab | User and group provisioning, RBAC, SSO concepts, MFA, Conditional Access, and Teams governance | [Read project overview](./documentation/project-case-studies/Technical-Projects-Overview.md) |
-| Proxmox and Ubuntu Server lab | Virtualisation, Linux administration, private networking, NAT, firewall rules, and Cockpit | [Read project overview](./documentation/project-case-studies/Technical-Projects-Overview.md) |
+## Technical skills
 
-## Technical areas
+- **Linux and system administration:** Ubuntu Server, Linux commands, users and groups, file permissions, password management, SSH, services, package management, cron, and troubleshooting.
+- **Identity and access management:** Okta, Microsoft Entra ID, IAM, SSO, MFA, role-based access control, user and group management, and Conditional Access concepts.
+- **Microsoft 365:** User administration, group management, access permissions, and Microsoft 365 administration concepts.
+- **Cloud and infrastructure:** AWS fundamentals, Azure fundamentals, Terraform, virtual machines, storage, and infrastructure as code.
+- **Containers:** Docker, Docker Compose, image building, container management, port mapping, environment variables, container networking, logs, and health checks.
+- **Security monitoring:** Microsoft Sentinel, KQL, sign-in logs, security alerts, and incident investigation concepts.
+- **Device management:** Scalefusion, device management, and BYOD concepts.
+- **Networking:** IP addressing, DNS, ports, SSH, firewalls, NAT, bridges, and connectivity troubleshooting.
+- **Tools:** Git, GitHub, Proxmox, and Cockpit.
 
-- Linux and Ubuntu Server
-- IT support and troubleshooting
-- Docker and Docker Compose
-- Python and automation
-- AWS and Microsoft Azure
-- Terraform
-- PostgreSQL
-- Prometheus and Grafana
-- Microsoft Entra ID and Microsoft 365
-- Microsoft Sentinel and KQL
-- GitHub and GitHub Actions
+## Career objective
 
-## Career direction
+I am looking for opportunities in IT Support, Technical Support, Cloud Support, Linux Administration, IT Operations, IAM Support, and Security Operations. My current professional experience is in fraud prevention and account security. The projects and labs in this portfolio show the technical skills I have been developing through practical work.
 
-I am exploring opportunities in IT support, cloud support, Linux/system administration, IT operations, and security operations. My current professional experience is in fraud prevention and transaction investigation; the technical projects here show the practical skills I am developing for a move into technology.
-
-## More about the projects
-
-See the [technical project overview](./documentation/project-case-studies/Technical-Projects-Overview.md) for more detail about the labs and practical work.
+I am continuing to improve these skills and would welcome an opportunity to apply them in a professional IT environment, learn from an experienced team, and gain further hands-on experience.
 
 ## Contact
 
 - GitHub: [@tushar9792](https://github.com/tushar9792)
 
-*I have described the scope of each project as accurately as possible. Personal labs and illustrative designs are not represented as production client deployments.*
+*The projects listed here represent practical exercises, personal labs, and portfolio work. Lab activities and illustrative configurations are not presented as production client deployments.*
