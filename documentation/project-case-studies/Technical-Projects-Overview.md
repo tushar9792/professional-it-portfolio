@@ -2,99 +2,104 @@
 
 ## About me
 
-I currently work as a Fraud Prevention Analyst and Representative. My day-to-day work involves reviewing alerts for suspicious transactions, investigating the activity to identify possible red flags, and checking whether those concerns can be explained by the available facts. When the red flags cannot be reasonably cleared, I prepare a fact-based investigation report and submit it through the Financial Crime Reference Portal to the Front Line Unit.
+I am a **Fraud Analyst** with over 5 years of professional experience in fraud prevention, transaction monitoring, financial crime prevention, and account security.
 
-This role has helped me build a careful and evidence-based approach to investigation, problem-solving, documentation, and risk assessment. I am now looking for an opportunity to move into a technology role where I can use these strengths while continuing to develop my technical skills.
+My professional experience includes monitoring account activity logs, handling account access restoration, and account suspension. I have also worked in areas related to AML, identity theft, account takeover (ATO), suspicious transactions, and malicious chargebacks. I have experience mentoring new team members and helping them understand work processes.
 
-Alongside my current work, I have been learning and practising IT infrastructure, cloud, Linux administration, automation, monitoring, and security through hands-on projects and labs. I prefer learning by setting things up, testing them, troubleshooting issues, and documenting what I have done.
+I am now looking for an opportunity to move into the IT industry and build my career in a technical role. Alongside my professional experience, I have developed technical skills through hands-on projects, virtual labs, and self-learning. I have worked with technologies related to IT support, system administration, cloud infrastructure, identity and access management, and security monitoring.
 
 ## Practical projects and labs
 
-### 1. IT Operations Monitoring Portal
+### 1. Azure infrastructure with Terraform
 
-Built a monitoring-focused application using Docker Compose, Python, PostgreSQL, Prometheus, and Grafana.
-
-Practical work included:
-- Running the application, database, Prometheus, and Grafana as separate services.
-- Adding an application health endpoint and Prometheus metrics.
-- Connecting Prometheus to the application metrics endpoint.
-- Creating and viewing operational dashboards in Grafana.
-- Adding automated tests through GitHub Actions.
-
-Source: [IT Operations Monitoring Portal](https://github.com/tushar9792/it-operations-monitoring-portal)
-
-### 2. AWS IT Support Portal
-
-Built a containerised IT support portal using Python, PostgreSQL, Docker Compose, and Nginx.
+Practised provisioning Azure virtual machine and storage resources using Terraform.
 
 Practical work included:
-- Running the application and database in containers.
-- Configuring service communication and port mapping.
-- Building and starting the environment with Docker Compose.
-- Troubleshooting application, database, and container issues.
-
-Source: [AWS IT Support Portal](https://github.com/tushar9792/aws-it-support-portal)
-
-### 3. Azure infrastructure with Terraform
-
-Worked on an infrastructure-as-code project to practise provisioning Azure virtual machine and storage resources using Terraform.
-
-Focus areas included:
 - Writing Terraform configuration and resource definitions.
-- Understanding infrastructure variables and deployment workflows.
-- Practising repeatable infrastructure provisioning.
+- Working with providers and variables.
+- Understanding infrastructure as code and repeatable provisioning.
+- Practising cloud resource configuration.
 
 Source: [Azure VM and Storage with Terraform](https://github.com/tushar9792/azure-vm-storage-terraform)
 
-### 4. Microsoft Sentinel and Entra ID alerting lab
+### 2. Microsoft Sentinel and Entra ID security lab
 
-Practised monitoring identity-related changes using Microsoft Sentinel, Entra ID audit logs, KQL, analytics rules, automation rules, and Azure Logic Apps.
+Worked with Microsoft Sentinel, Microsoft Entra ID sign-in events, and KQL queries.
 
-The lab covered:
-- Writing KQL queries to identify role assignment and licence-change activity.
-- Configuring scheduled analytics and incident automation.
-- Passing incident details into a Logic Apps notification workflow.
-- Troubleshooting audit-log ingestion, connector permissions, and dynamic alert fields.
+Practical work included:
+- Reviewing sign-in events and identifying unsuccessful login attempts.
+- Writing KQL queries to filter and examine security events.
+- Exploring security alerts and incident investigation.
+- Learning about analytics rules and automation concepts.
 
-This is documented as practical lab work and should not be read as a claim of a production security deployment.
+This is practical lab work, not a claim of a production security deployment.
 
-### 5. Microsoft Entra ID and Microsoft 365 IAM lab
+### 3. Microsoft Entra ID and Microsoft 365 IAM lab
 
-Worked through an IAM case study covering user and group provisioning, role-based access, SSO concepts, MFA, Conditional Access, Teams governance, and licence planning.
+Practised identity and access management concepts, including:
+- User and group management.
+- Role-based access control.
+- Single Sign-On (SSO) concepts.
+- Multi-Factor Authentication (MFA).
+- Conditional Access.
+- Microsoft 365 account and access administration.
 
-The document uses illustrative users and example policy values. It is a practical learning and design exercise, not a claim of a completed client production rollout.
+The work is a practical learning exercise and does not represent a completed client production rollout.
+
+### 4. Okta IAM and SSO lab
+
+Practised identity management and application access concepts using Okta.
+
+Focus areas included:
+- User access and identity management.
+- Application authentication.
+- Single Sign-On concepts.
+- Understanding the role of an identity provider in application access.
+
+### 5. Scalefusion device management lab
+
+Explored device management and BYOD-related administration concepts, including how organisations can manage and secure devices used for work.
 
 ### 6. Proxmox and Ubuntu Server lab
 
-Set up a nested virtualisation lab with Proxmox VE running inside VirtualBox and an Ubuntu Server virtual machine.
+Set up a virtualisation lab using Proxmox VE and Ubuntu Server.
 
 Practical work included:
-- Creating and configuring a private virtual network.
-- Working with Linux bridge networking, IP forwarding, and NAT.
-- Troubleshooting DNS and package repository connectivity.
-- Configuring firewall forwarding rules.
-- Enabling Cockpit for browser-based server administration.
+- Creating and managing virtual machines.
+- Linux user and group management and file permissions.
+- Configuring and testing SSH access.
+- Working with private virtual networks and Linux bridges.
+- Configuring IP forwarding, NAT, and firewall rules.
+- Troubleshooting network and DNS connectivity.
+- Using Cockpit for browser-based server administration.
 
-## Skills I am developing
+### 7. Zoho Mail and domain configuration
 
-- Linux and Ubuntu Server administration
-- Docker and Docker Compose
-- Python fundamentals and automation
-- AWS and Microsoft Azure fundamentals
-- Terraform and infrastructure as code
-- PostgreSQL
-- Prometheus and Grafana
-- Microsoft Entra ID and Microsoft 365 administration
-- Microsoft Sentinel and KQL
-- Git, GitHub, and GitHub Actions
-- Troubleshooting, investigation, and technical documentation
+Worked on domain-related email setup and basic administration.
+
+Practical work included:
+- Configuring DNS records for email.
+- Understanding domain and mail service settings.
+- Troubleshooting basic email delivery issues.
+
+## Technical skills
+
+- **Linux and system administration:** Ubuntu Server, Linux commands, users and groups, file permissions, password management, SSH, service management, package installation, cron, and troubleshooting.
+- **Identity and access management:** Okta, Microsoft Entra ID, IAM, SSO, MFA, role-based access control, user and group management, and Conditional Access concepts.
+- **Microsoft 365:** User administration, group management, access permissions, and Microsoft 365 administration concepts.
+- **Cloud and infrastructure:** AWS fundamentals, Azure fundamentals, Terraform, virtual machines, storage, and infrastructure as code.
+- **Containers:** Docker, Docker Compose, image building, container management, port mapping, environment variables, container networking, logs, and health checks.
+- **Security monitoring:** Microsoft Sentinel, KQL, sign-in logs, security alerts, and incident investigation concepts.
+- **Device management:** Scalefusion, device management, and BYOD concepts.
+- **Networking:** IP addressing, DNS, ports, SSH, firewalls, NAT, bridges, and connectivity troubleshooting.
+- **Tools:** Git, GitHub, Proxmox, and Cockpit.
 
 ## Career objective
 
-I am looking for an entry-level or transition opportunity in IT support, cloud support, Linux/system administration, IT operations, or security operations. I bring professional experience in fraud investigation and risk review, along with practical technical learning demonstrated through the projects in this portfolio.
+I am looking for opportunities in IT Support, Technical Support, Cloud Support, Linux Administration, IT Operations, IAM Support, and Security Operations. I bring professional experience in fraud prevention and account security, along with technical skills developed through practical projects and labs.
 
-I am continuing to build my skills and would welcome an opportunity to learn from an experienced technical team and contribute through consistent, hands-on work.
+I am continuing to improve my skills and would welcome an opportunity to apply them in a professional IT environment, learn from an experienced team, and gain further hands-on experience.
 
 ---
 
-*The projects listed here represent practical exercises, personal labs, and portfolio applications. Their scope is described honestly; illustrative designs and lab work are not presented as production client deployments.*
+*The projects listed here represent practical exercises, personal labs, and portfolio work. Lab activities and illustrative configurations are not presented as production client deployments.*
